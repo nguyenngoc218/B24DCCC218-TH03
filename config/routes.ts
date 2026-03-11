@@ -46,6 +46,41 @@ export default [
 		name: 'Bài 2: Todo List',
 		component: '@/pages/Bai2'
 	  },
+	  {
+    path: "/",
+    redirect: "/employee"
+  },
+
+  {
+    path: "/employee",
+    name: "Employee",
+    component: "@/pages/Employee"
+  },
+
+  {
+    path: "/service",
+    name: "Service",
+    component: "@/pages/Service"
+  },
+
+  {
+  path:"/appointment-manage",
+  name:"Appointment Manage",
+  component:"@/pages/Appointment-manage"
+
+},
+  {
+  path:"/statistic",
+  name:"Statistic",
+  component:"@/pages/statistic"
+},
+
+ {
+    path: "/appointment",
+    name: "Appointment",
+    component: "@/pages/Appointment"
+  },
+
 
 	// DANH MUC HE THONG
 	// {
